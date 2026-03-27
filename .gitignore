@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_metadata/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data files (uncomment if you want to exclude large data)
+# data/raw/
+# *.csv
+# *.parquet
+# *.h5
+
+# Model artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+models/*.bin

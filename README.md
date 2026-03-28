@@ -6,17 +6,16 @@ A personal sandbox for experimenting with AI, machine learning, and data analysi
 
 ```bash
 # Create a virtual environment
-python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+uv venv
+source .venv/bin/activate  
+
+# Windows: .venv\Scripts\activate
 
 # Install core dependencies
-pip install -e .
+uv sync
 
-# Install optional extras
-pip install -e ".[vision]"   # image processing
-pip install -e ".[nlp]"      # NLP tools
-pip install -e ".[data]"     # database & file format support
-pip install -e ".[dev]"      # linting & testing
+# Add packages
+uv add <package name>
 ```
 
 ## Project structure
